@@ -1,33 +1,215 @@
 {
-  "updatedAt": "2026-12-10T02:05:07Z",
+  "updatedAt": "2026-12-10T21:44:41Z",
   "source": "Google News",
   "items": [
     {
-      "title": "NY発「HARNEY & SONS」から選べる全4タイプの新春福袋が登場。最大約4万円相当の紅茶が2万7,000円に！",
-      "source": "STRAIGHT PRESS",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DTEM1VDZmZ3NWN2pDbTBaN2ZKa0ZGUF9wRDhrQ1BJSFFxX2R5b1RaNHRzUVJaOUlfZWFqaW9NczJPSkJUQnVZajBJWF9QVWdLa204?oc=5",
-      "publishedAt": "2026-12-10T01:52:30Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "ミルクティー専門店「ミルクティーサービス」が原宿にオープン。ソフトクリームや焼き菓子も登場！",
-      "source": "ELLE",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFM2OU85Y2x4dURhOVdpTDAtejBKWTFESExJRXhPQXlrWGdZTWszb0JMeWJKSGQyN1JKeWpqOWlYWlFOMjZLNTlGZGRTdFdsbzY2aURVTUJHNF9zUW96VkJhVENOV0E2S202R3pfUVZ0Zk5DVGxQb3duc3NEM3BmNg?oc=5",
-      "publishedAt": "2026-12-10T01:48:28Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "上海蟹やフカヒレ、あまおうも！ザ・プリンス パークタワー東京の贅沢な中華アフタヌーンティーを体験",
-      "source": "オズモール",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1USkhZTHVnQWhWbUxsdHYxbklxZkttWm41UFRUaGRRbUdpLWRDcDFCWG5OQXA0c1RQNHNxTVBzTTRZVERYWmx6TFZtQmQ1dG1yVTdsdzg5MTZMSVJqYVhnQ2xUOC1LM1JnZldja1NuM3U?oc=5",
-      "publishedAt": "2026-12-10T01:00:00Z",
+      "title": "【鎌倉市】DRESSY CAFEで苺尽くしのバレンタイン＆プリンセスドレスフェア開催",
+      "source": "湘南人",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96dnphQWNScXlLSTNIY1lLY2NfQ3Rhc29hanpuR0lqWXYxeXRINDZRMVFLZkQ1bXFYcE5CRlhrdnl0UjB1RGRyM09OblBxWVk1aGtZVmdVMFZGbktDcUhEMTBXdVJnTlZtelppWlJjZHVidw?oc=5",
+      "publishedAt": "2026-12-10T21:36:01Z",
       "query": "アフタヌーンティー"
     },
     {
-      "title": "12月から楽しめる東京のいちご×チョコレートアフタヌーンティー5選。紅茶やコーヒーのカフェフリー付き - OZmall",
+      "title": "発売2日で1000万本、キリン「午後の紅茶」に何が起きているのか…第3次紅茶ブームの正体",
+      "source": "UQライフ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUxXeE1xckVUbDBoTWhVOEI2VzdySkZneWJJT0JRSmQ4N0pUU1RQZlIySEtwSXBUQWNkY3QxYkNEck15UXNzcUc3NlZ4V1ZyZFdtQmx4eFhwMmZyTmRyMXJFdkdISTFfRmdjRXZJUTFlSHdCaktiNGJ2NTVUUjVVeQ?oc=5",
+      "publishedAt": "2026-12-10T21:26:32Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "「東京エディション銀座」のモダントラットリア「Sophie at EDITION」が届ける今年のクリスマス＆大晦日メニュー",
+      "source": "RICHESSE（リシェス）",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHpfc3RRb0FNMWVCUlNmMXozSXBvYXRHalhRSUgyWXNnTXFtVTVvNXZIRkpSdmRpTm9DYk5jeHZjT2FXbG5IQ2dYU0tnTVdIYW0wSXk2NFpqZjBGdW8zUFBpM0JEVDZNUzBSdnFBSjV4OXI0ZUR0NG5WaDhKZ3VhLU9qa1BsNU80X2tzamRTaEZfaVlTcC1EajJzU1lCWUw4Q2ZyejR3?oc=5",
+      "publishedAt": "2026-12-10T21:08:17Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "紅茶好きにはたまらない！濃厚なのにとろける「アールグレイチーズケーキ」",
+      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaeTBHMnJjTHBUTHludk5nYTkyYnh1cUtjckpuS1FoYVZyMHFZVjdlbTV5RnRZQlZxRlJVMTVsYjBRbnZGcEZDR3dxR3prSW1OeGxReFdVRTVsV2wwRUJDdnFnLWtNNFNDVFR0QUpB?oc=5",
+      "publishedAt": "2026-12-10T19:27:57Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "ルピシア、マリアージュ フレールも！香りで選ぶおすすめ「紅茶」9選",
+      "source": "TRILL",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ob2wxakJQMHZRZm5wRERjWi1zTE9XRThuVFNLR3lscWkxZ1Q4QXVsNFNPWWw2eGI0eFprTGMxcDNXZTkwa3ZMRHFOLWNzbG8?oc=5",
+      "publishedAt": "2026-12-10T18:50:00Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "【アルマーニ / カフェ 表参道】ホリデーシーズンに楽しむ、冬のシーズナル アフタヌーンティー｜Infoseekニュース",
+      "source": "Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ud0ltNlZRa3d6OTI5cEdicVBwcnRLaXBGWWhRUTUtQm83NF92WXZ3cVZqbDVSODltNWVTSUFhbjh5c0k2ZzZ1bjFtR0g2MTBkMUMyZmRiLTBMWERvcUdWVldKOFdGVElYZUpxUm5pb2w3Zw?oc=5",
+      "publishedAt": "2026-12-10T15:10:02Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "【ザ・リッツ・カールトン大阪】苺尽くしの2つのアフタヌーン体験「ストロベリーガーデンティーパーティー」と「ストロベリー",
+      "source": "ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FNm1jd0dsanlnNkRUSXZVVjd0U3lqZndZVTJNQVRMNUZ2NDlOVmhPY1RYcWs4eG5yLTJjTlNMam5MdGtsYzdubE5QV3ZwX2hwbG5YRXQxN0VZRW8tYlJGeHpyellRdWlXdFQyN1VZa0ZFWW90NHNCX3dzZw?oc=5",
+      "publishedAt": "2026-12-10T15:00:21Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "【福箱】日東紅茶「デイリークラブ」を実物の約12倍サイズで再現 “1万8428円”相当セットで1万円",
+      "source": "オトナンサー",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Kd1pkdjUtSzlTYmVtaDFlWjdBeHpDMkstdHhRaGVPTWRjQ2h1YTYyaDI0VFNiemZBVU40X2c3aXhXb1VWT3dsZVln?oc=5",
+      "publishedAt": "2026-12-10T14:00:08Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "ザ・プリンスギャラリー東京紀尾井町のX’masアフタヌーンティーで特別なひととき＆上質ニットケープコートを纏った50代冬のエレガントコーデ",
+      "source": "Web eclat",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRTdSSUNyWVIwRUNpcUZpdWZKQWRmTHl2cmFBNVFJZUU2aEo2SlBxNllhbVJRZmNNYkIxNV9pZHBKQTFZZFQ3Yk9SRDBwd2VrTDg5eFMzZE1nbW8?oc=5",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "苺尽くしのブッフェと白味噌が香る協奏曲！ザ・リッツ・カールトン大阪 アフタヌーンブッフェ「ストロベリーガーデンティーパーティー」とアフタヌーンティー「ストロベリーコンチェルト」",
+      "source": "Dtimes",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBJb1AyZUlvbExHM0Fva184cmZTVDVCY3pBRksxelZqZXpPempBcjJ2RHVYSjZTMFBQeGJUYWk5R3dWdlBaUXc?oc=5",
+      "publishedAt": "2026-12-10T13:35:23Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "Q-pot CAFE.新春スイーツ“もこもこひつじ”パフェ＆鏡餅風クリーム大福などアフタヌーンティー",
+      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QdHVHSVhrbW9XRWZpbVRzQmxZNmNnSkEzbE1NSk1mUmozOFA2LUZJZVo5clROVFJpSk5FYURmNk1IQ1dVRzBpc2xxZzJWLUpycG95MG01b19Tano1ZklPMHRPYUZKZjJaYzQydU1B?oc=5",
+      "publishedAt": "2026-12-10T13:20:22Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "午後の紅茶×仏老舗「ダマンフレール」限定ミルクティー、苺や桃など4種フルーツが香る華やかドリンク",
+      "source": "千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Bd25kMDg1ZDVMbDFwSlZfUFl6U3o3a2UzOGdPNW9SbG5BNXpiaEx6YUN2cXMtLVhrS3NwVEZ0VkYzb1VrTTdlOXY4R0tjR1BKX3NiY3ZKUDhxT1N0eFhr?oc=5",
+      "publishedAt": "2026-12-10T12:35:32Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "【苺のパフェ付きクリスマスアフタヌーンティー】全10品+カフェフリー+メッセージ",
       "source": "オズモール",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XOE9pNVQ5MVhnc205TDBNM2RqUnBfeE5MUUtEZy1DT0ltemxEVGRxY2FISmNBeW5rTGtaTU5yMmZLTUhlbzVCdmFSNFFMcXN1bzdFcGxlN0V1aHQyUF9XZlNaNTVLWjlNbWtaay14WnY?oc=5",
-      "publishedAt": "2026-12-10T01:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xbWNobU1WOFM1aHhaQXp2Qi1EZ3V3UjBKeGdBWkRRSXRXZTlkajRJd3JMaGFreVJzak9mU1I3S3FXSUNJSmJWRDhNc2JXZExQLUpKdmR1dzhBUWRlZFRwOG1YZEM?oc=5",
+      "publishedAt": "2026-12-10T11:37:30Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "1/1～ Strawberry, Darling Afternoon Tea+カフェフリー",
+      "source": "オズモール",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBONTVWVlZuUVJRVEhSZnhLcWd6bWgxdE9LVHZwa0FUS3RnLWNvTjMtbEhBeEtEaVU4eC0zSmZSaTNIamtYb1o3VVBTSFkwdE9WdUhLU2pXMHJCQXp3SzQtYlNpNA?oc=5",
+      "publishedAt": "2026-12-10T11:37:30Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "バレンタインを彩るハーゲンダッツの贅沢スイーツが登場！「いちごとチョコレートのご褒美アフタヌーンティーwithハーゲンダッツ」横浜・大宮にて限定販売",
+      "source": "Emo!miu",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5TVi1Da0Y2V05TdmRqSnZENmZmTE8xRTBEWUIwOTVPYmZoYWhyRTgzQ2xCaWtRMXZtWTlSN09pM1JiZXpV?oc=5",
+      "publishedAt": "2026-12-10T11:33:06Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "はちみつ専門店「タミツ」“アールグレイ香る”クリスマス限定ハニー、紅茶蜂蜜漬けのりんごコンフィも",
+      "source": "ファッションプレス",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TRDM0cEtuLXNwaUxleDUwX0Vlcl9DSV9fb0ozUTNNTEVUYjhjX3p6VUxvRWVwWC1JUDJ2M2ZoRXdpMGNaYkMxYk02dXF2V0F1VGR3?oc=5",
+      "publishedAt": "2026-12-10T11:25:00Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "“カイリューのアフタヌーンティー”がマリオット福井に登場へ！ 「はかいこうせんパフェ」など提供",
+      "source": "千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wUFlqZ3Fxd0hXaXVEV1ZEcnp5OTNxVmMzbmNMUkNsaU85UnFZZndYV3pFRURVRm5YRHF6Qm9CQmRjU2hoSWllZHQxN1U4RDFCZTdKUE9hamtXcUhzVzJZ?oc=5",
+      "publishedAt": "2026-12-10T11:04:15Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "【大粒で濃厚な「あまおう」を10種のスイーツで味わい尽くす】苺アフタヌーンティーセット～至福のあまおう～ 1月9日ご提供開始",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OZEJGTFFOcEhwZDRwVlR1d1hhTXZuSEVSQnItbV9SS2VsQ2d6bHV6SDZHVHZlVUVtcDdjMEdLek1XMHZQdFhncUc2a2ZWWUhfY0xmVk5ud3FpT2lMN0NhRncxa05DSjBBOHc?oc=5",
+      "publishedAt": "2026-12-10T11:00:01Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "【2026年12月発売】紅茶スイーツ新商品まとめ！セブン-イレブン「ミルクティーオールドファッションドーナツ」・ローソン「紅茶のシフォンケーキ（桃クリーム入り）」など",
+      "source": "えん食べ [グルメニュース]",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yRDJJVXN3UmZ3b0p5UUwySDE2OWc5T3Qzek5SWUJ5S2RSX0RndnRUeFMyTzFlRTM5Zk11NDVhMjlUY2ZaNGhJTFZMMmQwM1poT0loUy1XOFdUeC1rUTduRXE3ek9zLWFzT0pjctIBckFVX3lxTE9ZV2VTa1J0QmYxRFZoQVRIRHpackVOaFBVZVpxMUJ4Tl9xMk54NTFKbXp0SVBUREVTdkxHemVpa0pMeldnZVVkajY3ZUVhU3dYN19uc3Q4amdsdUVFV1VQb0JYclB6aV9WQXdzdHlQRm9PQQ?oc=5",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "【2026年12月発売】菓子パン新商品まとめ「あまおういちごのメロンパン」「紅茶が捗るジャムパン 2個入」など",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWkF4N0IxT3hRTFlCTkJWbWkydGVSTXVmTjR2QXhDQnZ4cEtMU0xCU0NsNjg3SG5WXzFNR3h2SnF5dE5Gdll4TmtUMnlUSWdKTEJseGFvYUVZTU5SUW03SUtmaHFLNl9fVlZ0NWlScTN3VkxsUlpIUndUeG5MaDVMOHpHNTMtRHQ5ekZnczN3dTZtQ3BWNnJmNHpRVkFtR0xHRnBEVWoyTjZKdHpOSmNpLWhZTExyZFJwbW5SMm1US3c4OHc4QTUySNIBeEFVX3lxTFBrUGM2dU1ndklEMU12WW5wSzM2cHJWdVBtaXg2eG9rNERTal9QbzVDMkNWcFd6WU5hUzBuWmFGYnNWYXNGUjMxQklnX1hvQUpGZ0hOQWtiS1NhbmRnX3lkemhnRWo0T2hHRDRlZlVPWkxnenBUUXphOA?oc=5",
+      "publishedAt": "2026-12-10T10:32:32Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "クリスマス限定の紅茶が当たる！英国紅茶ブランド【アーマッドティー】にて、「クリスマスキャンペーン」が12月10日よりスタート",
+      "source": "ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQ3d6T2VNcmtrLUhSY3F4V3FhSmYzd0VTQXJDd2xYcUJyR1VPVlJMbXliRnl6bmNkQWwxNlZyRDZjMEtBNFA2d2Njbm1lYllIcUgtRkZ6UlgwSWFWZ2x4bEQzOUNvZWU4M2pzcEVRa3NZTFFOemxVdzZ4aw?oc=5",
+      "publishedAt": "2026-12-10T10:15:23Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "“カイリューのアフタヌーンティー”がマリオット福井に登場へ！ 「はかいこうせんパフェ」など提供（クランクイン！）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tVkIxNVZ2bWVici1NcEdrMkxRRTNqZjRTRklZNWcwa1JYbzJVYWRDZS1XZzV5UTNxY2F1Q1lva1owb3hrRmtER3JFbTBpa2lIRW9ZZm5RbHI1UFNiUlRpTGhoSXNDZU5kNWtpQ0lPZ3psZGRxaDdGTHVwNzFvaTA?oc=5",
+      "publishedAt": "2026-12-10T10:00:00Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "【2026年】東京のクリスマスアフタヌーンティー２選｜東京エディション銀座＆プリンスギャラリー紀尾井町",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zdUJMekFkb3FNdmlURmJ0aVVOZUh0S3B1SDZ4MkdPTnk3X25Hb3VPc3JVRXRONldIeFlLSEduc1VVZnEwd0tLaURmR2w1Sm8yNkRhbFZDRDdqZ1gycE1aY0djdTF0RXlJQ0M3SGYwUWpwQdIBd0FVX3lxTE1VVE1NMXE3VW14aDZxRWVlenNaNU9wWThGWnNOMWRjZ2NiU1cwRjBqUEdhcjY4d1JfYW5WYnJSbEd5azdMY1BjV3RLRF9YX293dDZjTlRvV3dEM0ZUc2xsaWt5aVNzTk5hOEo2dnhoQjZIU203eHFn?oc=5",
+      "publishedAt": "2026-12-10T09:52:00Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "Minimal チョコレートアフタヌーンティー 27Winter【Minimal The Specialty 麻布台ヒルズ】｜レッツエンジョイ東京",
+      "source": "レッツエンジョイ東京",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hMmFSeXp5QnBUQTI4UGFfc3hCRy15UDhQUm5za2g3OWJPNmdGbjM0OWZIeFhoaUpyVGQxSVlKNDRQUWgtandaS25EdG4xbWplOVE?oc=5",
+      "publishedAt": "2026-12-10T09:47:49Z",
+      "query": "アフタヌーンティー"
+    },
+    {
+      "title": "【福箱】日東紅茶「デイリークラブ」を実物の約12倍サイズで再現 “1万8428円”相当セットで1万円 (オトナンサー)",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdV9Dck5Vci1BZTg3SlhKUU5pMEFPcjVwcjBEMjJYWWg2cTZHZnNUbUpUVjBaWkZoRUFzLWRaZ3RyZkVaanQzUXgzTjhqaE92MXMtNF8wUEZoTUNuY2Mwd3RqS1VDbEpMUlZGZFlXZzNzUEVOUnBGdDNNY0p4WEJuTG5GZkFhOWFFNDdna3ln?oc=5",
+      "publishedAt": "2026-12-10T08:15:00Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "香り豊かなTWG Teaの紅茶を飲み比べ！東京のクリスマスアフタヌーンティー3選。3時間カフェフリーも - OZmall",
+      "source": "オズモール",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mWGpZOGtxSGl0NFhqdDZ6OTZTZEh5dnB4NVZCdFRCRi1tSDBCekhlWDBiTkd4emFkeXg1M3QyRmxXbGsyRVpmNkEzYUJUcjdHMDlFc05NQXdvVG54QWF3WlZoSkcxVXFkdThYcmZJNFUwNzVPWGRV?oc=5",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "「紅茶の香りいっぱい」「アレルギーの心配なく」 尾張旭市の公立小中学校で特別な給食",
+      "source": "中日新聞Web",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmMWVBTndoMGNBb1pTNGZzVFR1b0pVY2NYZGJRS01pbDFZT1kyY1lpNGJZdzIteUxSVDNrWWdkSHNLLVEzTklYU0pCcldkaVIzM2JFOVV4d25GcmZSQzhvRlV3?oc=5",
+      "publishedAt": "2026-12-10T07:09:23Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "【午後の紅茶】9年ぶり復活！アップルティーソーダとディズニー限定ラベルに注目",
+      "source": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtUGh5bmNKTTBEYklLRTYzN29hSnRyVkZ6cUNPV1FTV1FIb3hqZVExZE5ZLTF3RHV5X3kyaVg1amxaVXk4QVdxZGZFbUFnbWd0V1VvMXNnQkZueHBWQTFxVHIxMGYwQkNXTkE4NGNzbjRYZFFHSHNZ0gF8QVVfeXFMTTJtSEV2ZnFJMllXbjZYdUNGaGtiWFRQeXdkVzFUbFMyNGkzUkFjZVNNY3h6OE8ycFdhcjZ5Y1h4YUJ1eWdsSUhOeVU0YzN4eXRZT0M3TVFCcmREY0lncGdrVGxOQTRCQ2VoSGZ4eVNObFJqRExMMXp5YTlYTw?oc=5",
+      "publishedAt": "2026-12-10T06:00:00Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "【2027新春福箱】会員限定先行予約分が好評のうちに受付終了！中身も箱も”日東紅茶”づくしの限定「福箱」の一般予約販売を開始 今年は特別仕様の福箱もご用意！",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwWVFVRl9GS1Z4TVA5T0NxWTlYVTRDeElsQURCX3BnWng0MThNXzN1ZVE0Yy1aRUtfYzMwLVk0b3YxYWItbU9LNXRVTTBQZ1dqUUlISzI4MkhyYUliaDNqaXNOSmR2Z1M3cHc?oc=5",
+      "publishedAt": "2026-12-10T03:00:02Z",
+      "query": "紅茶"
+    },
+    {
+      "title": "「ラブ・フォーチュン」ストロベリーアフタヌーンティー+TWGの紅茶・コーヒーおかわり自由",
+      "source": "オズモール",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EWC14R0dyV3FCVUpTbzRWeWp6dGZFS3JwVy1ud1FWRkluQ0xEbTZNSVdzQnhzY21ZSk5Ja3hxWFJGWlk3M0k4TG1RUkpyS2dSYV9WNXBMZjNFXy0xOFZ2c1d1RQ?oc=5",
+      "publishedAt": "2026-12-10T02:58:10Z",
       "query": "紅茶"
     },
     {
@@ -38,220 +220,52 @@
       "query": "和紅茶"
     },
     {
-      "title": "ダコ 栗のキャラメルの紅茶クリームクロフィン（ユーザー登録）クチコミ1件・評価6.0/7点",
-      "source": "もぐナビ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5YV3laNXl6QXBUUC1UQlpIZlFfT0hhNU44M3d2ODROZWdMa1FFYmFHUnhyYTBsUVFvYXMya0JvcmQtSXVma3ZOTk1B?oc=5",
-      "publishedAt": "2026-12-10T00:18:19Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "ホテル初の「クリスマスアフタヌーンティー」が大人気！HOTEL THE MITSUI KYOTO（磯貝由起） - エキスパート",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2NGN0tPRTlMeDNhMjhSSkYxME1tODN4NVFzRWJpNXJLeS02ZGl2dFFCbnBhbjhfd3lfWEdwMEg3cmdPX1A1M09uYzE4cWRmM3dqVEg1bF9TRkQyNEJrRFNqdV96ZERKQmZSQmIyWXM4cmRCWU1idHRyMWozRmNJU1E5ZzhPZV9q?oc=5",
-      "publishedAt": "2026-12-09T23:22:17Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "「奥様とかな？？」有吉弘行が公開！優雅すぎるアフタヌーンティーに「情報量が多すぎて笑っちゃう」とファン爆笑",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcGs2SWdMYWhpcVlGTXFnX1dYdmZtWDZaN0tWMWh1a25LLVpyM21oV0otaXpvdWVBS3A5dzNKSWg0b1VPQTJwdkJIaFIxNXpOdW9fMWgtd1dnZTA1YUFpVVFwenY0SG9BN2doMDhCZFo1XzhYOG5iZTkzZmVpSFRYS3QzUnlYZ0FwUklFU2VRaEZnWHgwUGlkN1M1N1drZkwwOW9pdUtFWXo0MEFwVzZGNUQtSFRaZlcwdG9mY3dFQ3k5UGhyVnA2NzZXOEVHbVppVm03S1MtT1czU3BOWVVQbUFkd1hrT0pDQnBYU3ln0gGeAUFVX3lxTFBhZXNvWDJQUkpXSTdnUk5DTGlOQnNwMnFvMDk4MFM1ME9NWUpPdDk0bEcyR0RzODJVUS00UFhtWUUwdDhzYW83c0stNDNrYUZKa21SYURIVk1FeWtBM3R4bFFndzR1d0xrT1FIV2NwZ2p1STdIVEZTSWQ1Z2VwY1ZvZVp4QmdMY1R2SEJjb0h0ZFhndkMyNGJjRlF4eE93?oc=5",
-      "publishedAt": "2026-12-09T22:05:08Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "発売2日で1000万本、キリン「午後の紅茶」に何が起きているのか…第3次紅茶ブームの正体",
-      "source": "ビジネスジャーナル",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xNGVXU01ISWJ3NzlHb29mWW9Sd3VDR1dHUVEwYkF5RE9rY2xaQllBSjFmNmZELXJZT2d2UzUzQ2t5aTJmc0UyNnlrQ3hMdXItQjg1eDZzYzB2SFk?oc=5",
-      "publishedAt": "2026-12-09T21:00:36Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "写真8/16｜アフタヌーンティー・リビング「ピーナッツ」スヌーピーのチャーム揺れるタンブラー＆ぬいぐるみ付きバッグ",
-      "source": "ファッションプレス",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLLWZsUmFlU1lpSEp2OW1UQjN3R3hlSnpsZ2pna0VFOVlWVWhUd2p1VmJtUkVrSHVHdnlRVnI2VmIxTUdjQUl5QTA1NHFITjVFR09QZ0xsV2R0ME4wZkdESlBNYWlGM0J1?oc=5",
-      "publishedAt": "2026-12-09T12:31:41Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "【資生堂パーラー】紅茶と果実が織りなす華やかな味わい。「東京ティー＆フルーツ」シリーズが登場",
-      "source": "BAILA（バイラ）",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rRlRBSFlBU1RqODBRZ01RbDJ0VTdmS1Q1S1A2ajF6U1E0RnRsdWlsS2NSVVNaWm0zQVh6czJJSlRfWkZZeF9HS0VkT0pfZDFrMm56eVhMb29tRFUzcnNnUVJuRQ?oc=5",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "「ひつじ」の干支アフタヌーンティーが中目黒で、“もこもこ羊”のチョコバナナパフェ＆モンブラン",
-      "source": "千葉テレビ放送株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13Tjk1Y0M5R0FZQVNHSWFlX05oXzhPX3RWVjBiQjhjb2N6SjJRS0dGZC0tTXdYRktDMzFZZHJnbTd5WDFTeW16MWVNZEkyQ3U5cHlHYUo3YktrbkxnWDZn?oc=5",
-      "publishedAt": "2026-12-09T10:34:28Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "【ゴンチャ新作】あまおう尽くしの華やかなホリデー限定ドリンク＆和紅茶が登場",
-      "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGJOLU9HWmN1TmJ0Sy1PX2JMcFFKMnVxUmV6bzY4VXhuUWVMY1N5M3ZWWkhkSDBIem1tM2pJU0hGalZJbUF6ZVFmVEJBcWJ4akVpTjdEZGRuWTBaZnFqVUNzN0hHald0Um11dkpTNW1mQndvaGpZX0U2QlpHWEljZ0Y1MVBITUhDMmQ0Z296NEJlUk5jaU9LT2xyX3gzdUk2ZlpEazdmS3FuUjh1LTJGcW1reWhEUXVXRVVDMDBfcEVuTzhITVJWLVZnTDlrWXU1OFHSAYIBQVVfeXFMT1lqTV85c0Z0T0NmQXBWcTB4dmlCT1paU2pBbUpNdFR3eEVnc0RDWXJ3Vld5YnMzbkdzdFpwdld3ejQyWC05N3YtWEZORktadjAzRWpoSVoxbnFUYmNnd3lFRUJqdGh1WU4ySDczVjlLbkZHb3BHSnNxRDYyckk2LWEzQQ?oc=5",
-      "publishedAt": "2026-12-09T10:30:00Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "ローソン Ｕｃｈｉ Ｃａｆｅ’ 紅茶のシフォンケーキ 桃クリーム入り（ローソン）コンビニオリジナル/コンビニスイーツの商品情報・クチコミ",
-      "source": "もぐナビ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBdUxpYXVNdktKbEgwcjk0ajRZcmhXZmFsdmxVYnZGWm1vWFc1RlZCd3VxWG1rU243U0J4QW9ra1BfdGpXSWlwakxR?oc=5",
-      "publishedAt": "2026-12-09T10:03:47Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "谷川岳ロープウェイ 天空のアフタヌーンティーで冬山を楽しんで 群馬・みなかみ町（群馬テレビ）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqUjJRbC1aYTYzZXJ3WlFlc3JiN0VNeWRjMlNvcUJONDBmMjdtcDFVR3g2NXVTTDlrOExrck9WelRLbmNDbVp1ejU0c2ZqWlFMQlBjbkJBaWQtNE5xSHZhbXNvN1BqRnZvTG5va2xvenBUMVNMbzcxTTRna0NlSFU?oc=5",
-      "publishedAt": "2026-12-09T09:52:24Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "ファミマに八天堂の「ミルクティーくりーむパン」が復活！紅茶がさらに濃厚に",
-      "source": "週刊アスキー",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0M09rS050VmR1bUloWUhKdXpZZGhLQ0RFTGwxeVhqdVNJSDl5cDRKX09ySE9pUG5kVFNCODNUa25TNExSb0NTdkRnbFJWNzRHZ0NaY0VBeEZyNWxJcEE?oc=5",
-      "publishedAt": "2026-12-09T08:30:00Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "ジュリーク ローズといちごのアフタヌーンティー+マリアージュフレール含むカフェフリー(平日)",
-      "source": "オズモール",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95YmtVREdJb3VxdUdhSEJaN1FwUVRfSDJsSHhRcjdtMXYxQ0t0SjhfeFN0S3BhazVoZXBDblFJZjZac0c4NFVsZkVGQzQ3bl9SMVh0MEdqbjNQODVXdFRwVWNJSQ?oc=5",
-      "publishedAt": "2026-12-09T08:23:24Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "【クリスマスアフタヌーンティー】ピスタチオモンブランなど+乾杯ドリンク＆カフェおかわり自由",
-      "source": "オズモール",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsS1BIU214ZTFyOGlrSkxTOUs4bktGaUducUJlYWVkM3I2SnFfV1pzcjdCN00wamkzc1lTM0JWUmVVdnFjWXlaeENnUnhhY3RQYVdISVpFd2F1Z3FicUs5eVMtZw?oc=5",
-      "publishedAt": "2026-12-09T08:23:21Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "ウォルドーフ・アストリア大阪×ラ・メゾン・デュ・ショコラのアフタヌーンティー、ショコラ尽くしで",
-      "source": "ファッションプレス",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wX1BBM01XcDBRZV9MREVqV0J0WnZWZE5FTEdxb3pLSUhZRXFNLWJJS2hhaTJwT0VKWVgwck9zbUR0ODRZNmZDZEdCRWN0dHk1clFv?oc=5",
-      "publishedAt": "2026-12-09T07:50:00Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "ラ・メゾン・デュ・ショコラ × ウォルドーフ・アストリア大阪 メゾン初、日本のホテルとのアフタヌーンティー コラボレーション「スイート クチュール アフタヌーンティー」2027年1月5日（火）より提供｜Infoseekニュース",
-      "source": "Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5NUFRQVVKaWJkSzZpWktqVjhQaTEtNTJ1dDN2U2VzYjlxOFJYQXFpXzR1SFdJVUhzek5lQldTRmNNVk9vRkRKX19WVUFicVdCTEtTV2ZjSTRrQlhmNkhlZmNXZWZ4Vi1YSTV4dUZCSkVuQQ?oc=5",
-      "publishedAt": "2026-12-09T07:37:18Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "【ゴンチャ新作】“あまおう”づくしのデザートティー「あまおうHoliday」が期間限定販売…シャリシャリ食感のジェラッティーも新登場",
-      "source": "ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CeDIzRWE5UDVkcXdQVFRtcXpiTUJwTTZfT0dkLU44OGl2ZGt5TVpMaWlYOWp3OWVnUWVzM05QdmU5SnRYbkpFVXdTaktQTHdXMS1LeThB0gFbQVVfeXFMTmFjbFE4OThsUEx5NjJYZnFybDlMUW5MeElnRGUyMnZkSURhVXo2ZU55azdYc0w1a0w0ekVyNW8xekt6eVJWdmZKTGpqOV94OERLMC1fSHdHeHRDbw?oc=5",
-      "publishedAt": "2026-12-09T07:11:31Z",
+      "title": "「和紅茶」味わって 後楽園で収穫した茶葉加工 ７００個限定",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xemtVS3VZVUtrczBlR3RkREwyclVwckpEblFuZmdFYTljZ0NwaFM4RzU5TUxfQzhHczM5TE53YVBDdk0yNXBiRUNIMktDc3dES2RFSlhEWl94OHZl?oc=5",
+      "publishedAt": "2026-12-09T22:22:26Z",
       "query": "和紅茶"
     },
     {
-      "title": "【いちご＆チョレート AFTERNOON TEA】選べるデザート1品付+「TWG」ティーフリー(1月14日～3月10日)",
-      "source": "オズモール",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCVm5DWUJfTGFxZkJmLWZMUkMybzlLUERkWVdLOEhHN010YlU0RGZTc05RNU90RS1PcG1XQ2lKTU9IVE0zY3pYcEN4UmVMNHRJa3JCTlg1SUtIT1pqQmFCVldTQzE?oc=5",
-      "publishedAt": "2026-12-09T06:57:55Z",
-      "query": "アフタヌーンティー"
+      "title": "画像3 / 25＞【ゴンチャ新作】“あまおう”づくしのデザートティー「あまおうHoliday」が期間限定販売…シャリシャリ食感のジェラッティーも新登場",
+      "source": "ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16cFhnMnhZOF9YLWJZREhwSXRmSW8zMG5pVVN3dU9NSUJpeC1GbzljTXh2d0piaEkwbFFmTUpHYVFoNmJYcXF3bEljQzdqckt4clhnSC1DMHI5YkJpYjVLNzFMMzhRdUs2VWVwNUZB?oc=5",
+      "publishedAt": "2026-12-09T14:16:16Z",
+      "query": "和紅茶"
     },
     {
-      "title": "アフタヌーンティー・リビング「ピーナッツ」スヌーピーのチャーム揺れるタンブラー＆ぬいぐるみ付きバッグ",
-      "source": "千葉テレビ放送株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vRkVHVzJlZnVKYTZqX3RGbnNtUlc1Uktpd0lMeFBtQVhPX3Q0LXp0cWd5VHRHM3pXMkx6SElONkdadUtwYk5OUk52bnRiUEpQWDAwU24zUzBnemNfTlhj?oc=5",
-      "publishedAt": "2026-12-09T06:19:21Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "【リゾナーレ熱海】空と海を望む絶景空間で、和紅茶の多彩な魅力に出会う春のイベント「天空のティーポート」初開催",
-      "source": "CREA WEB",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ka3h3dVRXUHhDN2VhMGZ6UGVrNEJoLXh4M3ZDbUVndXlEOXN0LUhaRXY2bkdTRWVSVmF5bXlYUUtzNDBqNE9VVTM2ODh6NVJ3Nk5INjlENDV3TVd3ZFJodDdzbkdlS0xCblY5bUk3ZVZRdw?oc=5",
-      "publishedAt": "2026-12-09T05:22:29Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "いちごとチョコレートをスイーツからセイボリーまで味わう！ザ ロイヤルパークホテル アイコニック 名古屋 7F「THE 7th TERRACE」冬限定「THE 7th アフタヌーンティー いちご×チョコレート」",
-      "source": "Dtimes",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4wcjRlYVNReGtoU3RvLWFFSzFKMzU5cHN3bFhDS0tfVmFQUktVUzBicUFtSkk3dVhFN3dRc0F3ZENDaURFS2c?oc=5",
-      "publishedAt": "2026-12-09T05:16:45Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "いちごとチョコレートが彩る冬限定「THE 7th アフタヌーンティー」 ロゼスパークリング付プランや平日夜限定の提供も／ザ ロイヤルパークホテル アイコニック 名古屋 | 三菱地所ホテルズ＆リゾーツ株式会社のプレスリリース",
-      "source": "PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OUFNHRjJrQVRyclNjUHNyM3Z0WG1PdklmbzdtdWc0b2dqLUxUdUF6N01xZFdSNW1ERllDWUdDVjFXT1pNVGxpR3VVUGRYV1dwcGV2U250dmFaZUZnNjVwTWliQ2YxYmZOSkE?oc=5",
-      "publishedAt": "2026-12-09T05:00:01Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "［リゾナーレ熱海］空と海を望む絶景空間で、和紅茶の多彩な魅力に出会う春のイベント「天空のティーポート」初開催（PR TIMES）",
-      "source": "毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdEp6MmNWLXhSUkpiUlREWUVIWVFlQkpTRXIyRE5jSGFnZ2UybVAzNTF4c0tGVVR3RzZfYUY4akxKeUtlblBzNndoR29CWV9ERlBnM0VYLUFCQldpNlVLQkk4dWhuejhs?oc=5",
-      "publishedAt": "2026-12-09T04:53:59Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "【京都】ツリーと楽しむ♡フォーシーズンズホテル京都のクリスマスアフタヌーンティー",
+      "title": "【ゴンチャ新作】あまおう尽くしの華やかなホリデー限定ドリンク＆和紅茶が登場（ARNE）",
       "source": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HelRRT0ttR2p5QWtkZHRpUVdiaFRTX1pHWW9EUnVXeDhKUkZBeERPVDNHSFp2SUdRWVpWQjI5OEo3eXgwa0pGX0I2MjBEbXFzR2hlTmEyUVBwQ0pDSmZrSjFqQWtHV3lJVUhtTlZrMlVlcEhjc0xF0gF8QVVfeXFMTWFwdDY0T25UN3ZmcFNRMU16T0YyeHVoWGt6QVJMZUg5bGVWT1d2NWIyekNkVnpFUzA1cmM2Mi1UYWpQOThLZHgzMkFocjNsZ3RLVzJzMXdoVVBNNEdaTFdnMGlHM0RIalF2aTVUT1ZxUkdtVHZFRUlCdVVpSA?oc=5",
-      "publishedAt": "2026-12-09T04:30:00Z",
-      "query": "アフタヌーンティー"
-    },
-    {
-      "title": "「キリン 午後の紅茶 アップルティーソーダ」ディズニー＆ピクサーキャラのパッケージで登場",
-      "source": "au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrRHVsczZLV0hXZWpEb2t6T2cyRFpTZ1p6cXk0dFBJYWdMTmhPd19veHo1a1BBM1hKdmJDUnFFOXFkdlpUZTZ0OXBWYktlY2l3a1JjcnFYTmR4T2tIMDNXekRYaHlBNUx1TGRYWVJB?oc=5",
-      "publishedAt": "2026-12-09T03:21:24Z",
-      "query": "紅茶"
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NdmZ3NzU1V2libXFXaHlNbHVtd0hrS1BFal84TWdpVlJWcjkyOWFLWkFadGNFMFhPSWpNalRmYWl0TDZvNjRnMTNTRVRJOG5acVB3cmI0OER3Y0I0ZEZNLVlZNmVzc2NwbkpQbGJYbURUNWE5b21vbjZkYnI?oc=5",
+      "publishedAt": "2026-12-09T10:30:00Z",
+      "query": "和紅茶"
     },
     {
       "title": "静岡8大茶産地の和紅茶を絶景の白砂カフェで飲み比べ！リゾナーレ熱海 “天空のティーポート”",
       "source": "Dtimes",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YSFVGVzVqSEh3NGgtR3BjVTVsb0UweDZxRkNTYzRXOTNXejR2a2RzMkRKSTMyQ080UkR3LTF0S2hOSVpTZEE?oc=5",
       "publishedAt": "2026-12-09T03:11:54Z",
-      "query": "紅茶"
+      "query": "和紅茶"
     },
     {
-      "title": "リゾナーレ熱海で和紅茶イベント「天空のティーポート」を初開催",
-      "source": "Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfTDFLbkYtRURfNTVPN0QwRE0wVjFaTEtILVlGWFBKNVdsYWRNZVhNY2ZqMlVaUk1CTGJzNGtvMXFaazM3QlpZ?oc=5",
+      "title": "【リゾナーレ熱海】空と海を望む絶景空間で、和紅茶の多彩な魅力に出会う春のイベント「天空のティーポート」初開催",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRGQ4LUM3U3ZrT0RpY2RjWHNPTWdEcWtTZ241YV9SSXl6ZTZoTVEzV0JzQk5JMm00UnJWNW10aWd1OWZWbS0wYkxubEUySlBxYzFFb3RFNUJ4c2pWQjg2eVNTa2hRMWN3Q1E?oc=5",
       "publishedAt": "2026-12-09T03:00:02Z",
       "query": "和紅茶"
     },
     {
-      "title": "『刀剣乱舞ONLINE』と「日東紅茶」のコラボセットが2026年も発売！ へし切長谷部、肥前忠広、後家兼光デザインの特別なセットが予約販売開始",
-      "source": "eeo",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WkRyR2JTYkU3VEhqcWhEU2xtYjlDbENEVDM4d1E0bk5CS2ZJb3VIQURPVDAwdzZPTlVCaEx1WDRyWHJuV3pEZ3NaT2pMSmVVYzhXQQ?oc=5",
-      "publishedAt": "2026-12-09T02:19:57Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "紅茶の香りを、夜のバスタイムへ。P...｜Release No.3125405｜eltha（エルザ）",
-      "source": "eltha",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RSzF6UnJnTklPU3BORXhTckpoTDZVMmdmcnVRUzBCcm9ZaWgyOXY2amdQMF9iQmJwamhORUFmWmZZZUkteGxwRVRlWDdsY3RzamVtOElzUElGLXJRVFE?oc=5",
-      "publishedAt": "2026-12-09T00:47:00Z",
-      "query": "紅茶"
-    },
-    {
-      "title": "「和紅茶」味わって 後楽園で収穫した茶葉加工 ７００個限定",
-      "source": "山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3OF9sVHNJNXgyX3NITGxBdGF1SC13eEhrdHdPVzYzTnFDZUJuTWtERDRxRVpqeFVoRXFja251d0wyUmU0MHZMWTJZS0p5NWN3dzFhMjdUTlVwaGZDSlhLT2NEMWZheGNxQjA2V3pSdk4wMXlQQk1IbS13?oc=5",
-      "publishedAt": "2026-12-08T03:36:58Z",
-      "query": "和紅茶"
-    },
-    {
-      "title": "京都旅行で行きたい！老舗の宇治茶や京菓子を味わう、和のアフタヌーンティー5選。最中や手鞠鮨、和紅茶も - OZmall",
-      "source": "オズモール",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSm4yWUNXOE91RXF5VjV6bnJHUE5kNWRWWlF5RUpiZHRlcXNmZ2tGQ3VHVWo1eWR1djlOejJ0MDlNVkFpX0o5ZTVBZElYZnNJeHF1THhqd0Y2VC13S1ZHQXU3Y3kzZ0RiNzBKMkJCZzI?oc=5",
-      "publishedAt": "2026-12-07T07:03:27Z",
-      "query": "和紅茶"
-    },
-    {
-      "title": "画像15 / 25＞【ゴンチャ新作】“あまおう”づくしのデザートティー「あまおうHoliday」が期間限定販売…シャリシャリ食感のジェラッティーも新登場",
+      "title": "【ゴンチャ新作】“あまおう”づくしのデザートティー「あまおうHoliday」が期間限定販売…シャリシャリ食感のジェラッティーも新登場",
       "source": "ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yUndleWx6QVFEV1FiSjAxQjI1azNJRDQxa3VzaGg0VFA2Z3N2OXA4NXF6dzlKQWd2aGc5TlJKQUxfX2M4Z0hrWTFlMlE2b2todUE1Uzd6UUtyZFFHNjRLbzVqaU9aQlJrV2cwa0lR?oc=5",
-      "publishedAt": "2026-12-06T19:24:41Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CeDIzRWE5UDVkcXdQVFRtcXpiTUJwTTZfT0dkLU44OGl2ZGt5TVpMaWlYOWp3OWVnUWVzM05QdmU5SnRYbkpFVXdTaktQTHdXMS1LeThB0gFbQVVfeXFMTmFjbFE4OThsUEx5NjJYZnFybDlMUW5MeElnRGUyMnZkSURhVXo2ZU55azdYc0w1a0w0ekVyNW8xekt6eVJWdmZKTGpqOV94OERLMC1fSHdHeHRDbw?oc=5",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "query": "和紅茶"
+    },
+    {
+      "title": "茶を使った３種のチョコ商品化 和紅茶、抹茶、ほうじ茶 イシヤマユウエン合同会社",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JNHdMWFcwT2tTc3NoMU04eXNYeUJtN3pkUUxOaDBQdzd0Y214Qnl0ckpQajBnV1hzVlh6ODlxcl9JbUN3RkcwS3J2b0lCY25IMFlvQnpJYk9aNWEyeF9YaGxOcUJ6RUE?oc=5",
+      "publishedAt": "2026-12-07T08:00:00Z",
       "query": "和紅茶"
     },
     {
@@ -266,20 +280,6 @@
       "source": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBITWtFcnZuUXBOVlk5SGRDZ3NMNFBISTdpVlZTYXZHSGdtYUIxU1JsSzRkTV8xUWd4REF2NTU4cXlZRTctTVl2ano2YnVUdm0wdnNkUUZzN2E0b3F2VmZrcGhfdkd4bGpHNFFSRU5wWHg5ckJpZktkZ0VRR25TNzQ?oc=5",
       "publishedAt": "2026-12-06T05:50:00Z",
-      "query": "和紅茶"
-    },
-    {
-      "title": "「コーヒー通でしたが、はまりそうです」 温活農園の人気“和紅茶”が15%オフセール中！「通常の紅茶とは別物なので試してほしい」「毎日でも飲めそう」【レビュー】",
-      "source": "ねとらぼ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qWFJpWV9RZmpjTEszMy05NGN1Q3QyaG9vRGVoQzBLV1BuNFoyQUsySlFHaWNraXVVbXVVVXl3blVJMDRXd0JoLWN4bHlmb2Y4Ry1QVnZ0R2RSa0pxbzhDclpWNEU4Zw?oc=5",
-      "publishedAt": "2026-12-06T05:50:00Z",
-      "query": "和紅茶"
-    },
-    {
-      "title": "画像16 / 25＞【ゴンチャ新作】“あまおう”づくしのデザートティー「あまおうHoliday」が期間限定販売…シャリシャリ食感のジェラッティーも新登場",
-      "source": "ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55RGVpeUJRQ25ZYkJuaVVsN2x5Wm1jVFZfUDJSLU5GdHY0YlhYRDVfaFQwbFVRN0RWQXhFTVpaRy1JSnJCZklOY09aQzBPN0NEYTRETm1oaGVENXNJS3pCbjZMem1zVzB4V3gxUGF3?oc=5",
-      "publishedAt": "2026-12-05T14:15:39Z",
       "query": "和紅茶"
     }
   ]
